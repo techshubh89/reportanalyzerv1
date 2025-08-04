@@ -1,0 +1,11 @@
+wabanumber,tmplname,pricingmodel,pricingtype,origintype,accountid,requestedcount,submittedcount,sentcount,deliveredcount,readcount,failedcount
+WABA001,Welcome_Template,Model1,Type1,Origin1,ACC001,1000,950,900,850,800,50
+WABA001,Order_Confirmation,Model1,Type1,Origin1,ACC001,500,480,460,440,420,20
+WABA002,Welcome_Template,Model2,Type2,Origin2,ACC002,800,760,720,680,640,40
+WABA002,Shipping_Update,Model2,Type2,Origin2,ACC002,300,285,270,255,240,15
+WABA003,Welcome_Template,Model1,Type1,Origin1,ACC003,1200,1140,1080,1020,960,60
+WABA003,Payment_Reminder,Model1,Type1,Origin1,ACC003,400,380,360,340,320,20
+WABA004,Welcome_Template,Model3,Type3,Origin3,ACC004,600,570,540,510,480,30
+WABA004,Delivery_Notification,Model3,Type3,Origin3,ACC004,200,190,180,170,160,10
+WABA005,Welcome_Template,Model2,Type2,Origin2,ACC005,900,855,810,765,720,45
+WABA005,Customer_Support,Model2,Type2,Origin2,ACC005,150,142,135,128,120,8 
